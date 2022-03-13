@@ -1,4 +1,4 @@
-import { Project, ProjectStatus } from '../models/project.js';
+import { Project, ProjectStatus } from '../models/project';
 
 // Project State Management
 // State Base Class (For this project it doesn't make a difference, but it will in bigger projects when we need multiple states)
