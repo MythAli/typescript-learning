@@ -1,5 +1,5 @@
 interface ErrorContainer {
-  id: string; // If prop type is string, this also has to be a string, and so on
+  id: string;
   [prop: string]: string; // Property name is a string, and the value is a string
 }
 

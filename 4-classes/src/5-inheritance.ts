@@ -40,8 +40,9 @@ class AccountingDepartment extends Department5 {
 const iT = new ITDepartment('a1', ['Max']);
 iT.describe();
 
-
 const accounting5 = new AccountingDepartment('b1', []);
 accounting5.addReport('Something went wrong!');
 accounting5.describe();
 accounting5.printReports();
+
+console.log('//////////////////////');

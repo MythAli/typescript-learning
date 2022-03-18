@@ -5,7 +5,7 @@ let userName: string;
 userInput = 5;
 userInput = 'Max';
 
-// userName = userInput; // Here we get an error, because userInput is unkown, meaning it could be anything, so TypeScript won't allow a string to be assigned to that
+// userName = userInput; // Here we get an error, because userInput is unknown, meaning it could be anything, so TypeScript won't allow a string to be assigned to that
 if (typeof userInput === 'string') {
   userName = userInput; // TypeScript will catch that we are checking first
 }

@@ -25,3 +25,5 @@ accounting4.addEmployee('Ali');
 
 accounting4.describe();
 accounting4.printEmployeeInformation();
+
+console.log('//////////////////////');

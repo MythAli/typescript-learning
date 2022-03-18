@@ -1,4 +1,4 @@
-// An interface describes the structure of an object like below. We can ask why not use "type" instead of "interface", well type would work on most cases, but interface is more specific for objects and classses, and would stand out like taht
+// An interface describes the structure of an object like below. We can ask why not use "type" instead of "interface", well type would work on most cases, but interface is more specific for objects and classses, and would stand out like that
 interface Person {
   name: string;
   age: number;

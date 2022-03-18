@@ -17,4 +17,4 @@ const person: {
 };
 
 console.log(person);
-// console.log(person.nickname); Here it will give us an error because nickname is not a prop
+// console.log(person.nickname); //Here it will give us an error because nickname is not a prop

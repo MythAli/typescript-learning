@@ -3,7 +3,7 @@
 const userInputElement = <HTMLInputElement>document.getElementById('user-input')!;
 /* 2 */
 const userInputElement2 = document.getElementById('user-input')! as HTMLInputElement;
-/* This second way is helpful with React, so we don'y bump into any problems */
+/* This second way is helpful with React, so we don't bump into any problems */
 
 userInputElement.value = 'Hi there!';
 // When we get element through id, typescript be default won't know what the element is, but would just label it as "HTML Element". So since it doesn't know it's an input element, it would give us an error when we try to access value. So we specify "HTMLInputElement" in this case

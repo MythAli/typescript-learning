@@ -28,3 +28,5 @@ accounting3.addEmployee('Batool');
 
 accounting3.describe();
 accounting3.printEmployeeInformation();
+
+console.log('//////////////////////');

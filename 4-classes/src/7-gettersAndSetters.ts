@@ -71,3 +71,5 @@ accounting7.mostRecentReport = 'Year End Report';
 console.log(accounting7.mostRecentReport);
 accounting7.describe();
 accounting7.printReports();
+
+console.log('//////////////////////');

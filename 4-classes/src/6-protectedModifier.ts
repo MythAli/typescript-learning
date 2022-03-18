@@ -52,3 +52,5 @@ const accounting6 = new AccountingDepartment2('b1', []);
 accounting6.addReport('Something went wrong!');
 accounting6.describe();
 accounting6.printReports();
+
+console.log('//////////////////////');

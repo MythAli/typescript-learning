@@ -4,13 +4,13 @@
 var ADMIN = 0;
 var READ_ONLY = 1;
 var AUTHOR = 2;
-var person = {
+var person1 = {
     name: 'Ali',
     age: 23,
     hobbies: ['Sports', 'Cooking'],
     role: ADMIN
 };
-if (person.role === ADMIN) {
+if (person1.role === ADMIN) {
     console.log('He is and Admin');
 }
 /* TypeScript Enum */
@@ -31,7 +31,7 @@ var person2 = {
     name: 'Moe',
     age: 25,
     hobbies: ['Sports', 'Cooking'],
-    role: Role.ADMIN
+    role: Role.AUTHOR
 };
 if (person2.role === Role.AUTHOR) {
     console.log('Is Author');

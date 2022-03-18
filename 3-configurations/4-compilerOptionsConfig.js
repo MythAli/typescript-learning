@@ -17,7 +17,7 @@ const config = {
     "declaration": true,    // Those two matter if we are shipping our library to other people
     "declarationMap": true,
 
-    "sourceMap": true,      // Helps us with debugging. If we set this to true, and we run compiling again, we see that we will get "js.map" type files. These files act as a bridge, which is understood by modern browsers and their developer tools to connect the JavaScript files to the input files (TypeScript files). So now in the browser, in developer tools, under "soruces" we can also see our TypeScript Files, and we can add breakpoints and apply other debugging methods. (Make sure sourcemaps are enabled in browser)
+    "sourceMap": true,      // Helps us with debugging. If we set this to true, and we run compiling again, we see that we will get "js.map" type files. These files act as a bridge, which is understood by modern browsers and their developer tools to connect the JavaScript files to the input files (TypeScript files). So now in the browser, in developer tools, under "sources" we can also see our TypeScript Files, and we can add breakpoints and apply other debugging methods. (Make sure sourcemaps are enabled in browser)
 
     "outDir": "./dist",     // We normarlly would have seperate files, ones for TypeScript, and others for JavaScript. Here for example, "src" for ts and "dist" for js. So we use outDir to set the destination.
 

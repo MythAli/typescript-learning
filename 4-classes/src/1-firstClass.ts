@@ -14,3 +14,5 @@ class Department {
 const accounting = new Department('Accounting');
 console.log(accounting);
 accounting.describe();
+
+console.log('//////////////////////');

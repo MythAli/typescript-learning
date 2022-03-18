@@ -6,14 +6,14 @@ const ADMIN = 0;
 const READ_ONLY = 1;
 const AUTHOR = 2;
 
-const person = {
+const person1 = {
   name: 'Ali',
   age: 23,
   hobbies: ['Sports', 'Cooking'],
   role: ADMIN,
 };
 
-if (person.role === ADMIN) {
+if (person1.role === ADMIN) {
   console.log('He is and Admin');
 }
 
@@ -36,7 +36,7 @@ const person2 = {
   name: 'Moe',
   age: 25,
   hobbies: ['Sports', 'Cooking'],
-  role: Role.ADMIN,
+  role: Role.AUTHOR,
 };
 
 if (person2.role === Role.AUTHOR) {

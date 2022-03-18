@@ -27,3 +27,5 @@ accounting2.addEmployee('Moe');
 
 accounting2.describe();
 accounting2.printEmployeeInformation();
+
+console.log('//////////////////////');
