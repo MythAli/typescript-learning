@@ -17,3 +17,15 @@ function merge2<T, U>(objA: T, objB: U) {
 const mergedObj3 = merge2({ name: 'Age', hobbies: ['Sports'] }, { age: 30 });
 /* If we hover on this here, we see that typescript now understands */
 console.log(mergedObj3.name);
+
+/*
+- For different type of functions, this is how we can use generics:
+*/
+
+const mergeFun = function <T, U>(objA: T, objB: U) {
+  return Object.assign(objA, objB);
+};
+
+const mergeArrow = <T, U>(objA: T, objB: U) => {
+  return Object.assign(objA, objB);
+};
